@@ -137,7 +137,7 @@
 
     <section id="gallery" class="carousel-section">
       <div class="container">
-        <div id="carouselFce" class="carousel slide" data-ride="carousel">
+        <div id="carouselFce" class="carousel slide" data-ride="carousel" data-interval="3000">
           <div class="carousel-inner">
             <div class="carousel-item active">
               <img src="gambar 2.jpeg" class="d-block w-100" alt="Foto F/ACE 1">
@@ -153,10 +153,12 @@
           </div>
 
           <a class="carousel-control-prev" href="#carouselFce" role="button" data-slide="prev">
-            <span class="panah-btn">&#10094;</span>
+            <span class="panah-btn" aria-hidden="true">&#10094;</span>
+            <span class="sr-only">Previous</span>
           </a>
           <a class="carousel-control-next" href="#carouselFce" role="button" data-slide="next">
-            <span class="panah-btn">&#10095;</span>
+            <span class="panah-btn" aria-hidden="true">&#10095;</span>
+            <span class="sr-only">Next</span>
           </a>
         </div>
       </div>
@@ -177,7 +179,6 @@
             el.style.display = cocok ? '' : 'none';
             if (cocok) jumlah++;
           });
-          // Jika hanya sebagian yang tampil, taruh di tengah
           row.classList.toggle('justify-content-center', jumlah < kolom.length);
         }
 
@@ -185,7 +186,6 @@
           document.getElementById('members').scrollIntoView({ behavior: 'smooth' });
         }
 
-        // Pilih member dari dropdown navbar
         document.querySelectorAll('.pilih-member').forEach(function (item) {
           item.addEventListener('click', function (e) {
             e.preventDefault();
@@ -200,7 +200,6 @@
           });
         });
 
-        // Cari member berdasarkan nama
         document.getElementById('formCari').addEventListener('submit', function (e) {
           e.preventDefault();
           var kata = document.getElementById('inputCari').value.trim().toLowerCase();
