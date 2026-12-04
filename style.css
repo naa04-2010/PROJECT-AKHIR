@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  background-color: #fff5f9;
+  color: #3a2430;
+}
+
+#mainNav {
+  background-color: #ffa6c9;
+  width: 100%;
+  z-index: 1030;
+}
+
+#mainNav .navbar-brand,
+#mainNav .nav-link {
+  font-weight: bold;
+}
+
+#mainNav .dropdown-menu,
+#mainNav .dropdown-item {
+  background-color: #fff5f9;
+  color: #3a2430;
+}
+
+#mainNav .dropdown-item:hover {
+  background-color: #ffe3ee;
+  color: #d63384;
+}
+
+#mainNav .form-control,
+#mainNav .btn-light {
+  border-radius: 20px;
+  color: #d63384;
+}
+
+.jumbotron {
+  background: url("img/gambar 1.jpeg") center top / cover no-repeat !important;
+  height: 770px;
+  margin: 0 !important;
+  padding-top: 56px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+}
+
+.jumbotron h1 {
+  color: #d63384;
+  font-size: 52px;
+}
+
+.jumbotron .lead,
+.jumbotron .hero-subtitle {
+  color: #e83e8c;
+  font-size: 20px;
+}
+
+.jumbotron hr {
+  border-top: 2px solid #ffa6c9;
+  width: 400px;
+  margin: 20px auto;
+}
+
+.jumbotron .btn-lg {
+  background-color: #ff85b5;
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 26px;
+}
+
+.jumbotron .btn-lg:hover {
+  background-color: #e83e8c;
+}
+
+.member-section {
+  padding: 60px 0 30px;
+}
+
+.kotak-judul,
+.kotak-member {
+  background-color: #ffffff;
+  border: 2px solid #ffa6c9;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.kotak-judul {
+  margin-bottom: 35px;
+}
+
+.member-title {
+  color: #d63384;
+  font-size: 32px;
+}
+
+.member-subtitle {
+  color: #6b4558;
+  margin-bottom: 0;
+}
+
+.foto-profil {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 3px solid #ffa6c9;
+  margin-bottom: 14px;
+}
+
+.kotak-member h5 {
+  color: #d63384;
+  font-size: 20px;
+}
+
+.member-role {
+  color: #e83e8c;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.member-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: justify;
+  margin-bottom: 0;
+}
+
+.carousel-section {
+  padding-bottom: 60px;
+}
+
+.carousel-inner {
+  border: 2px solid #ffa6c9;
+  border-radius: 12px;
+}
+
+.carousel-item img {
+  height: 480px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  opacity: 1;
+}
+
+.panah-btn {
+  width: 44px;
+  height: 44px;
+  line-height: 40px;
+  border-radius: 50%;
+  background-color: #fff5f9;
+  border: 2px solid #d63384;
+  color: #d63384;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.panah-btn:hover {
+  background-color: #ffa6c9;
+}
